@@ -38,3 +38,14 @@ Computer Science and Engineering
 
 ## Project Guide
 Vishwa Jyothi
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.webp)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.webp)
+
+### Version Timeline
+![Version Timeline](screenshots/version-timeline.webp)
